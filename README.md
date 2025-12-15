@@ -3,7 +3,7 @@
 # Overview
 This mini project is a simple web page created using HTML and CSS. The project demonstrates basic web design principles and styling techniques, providing a foundation for further development in web technologies.
 
-*Live URL:* [Click Here](https://htmlify.artizote.com/r/0jeb)
+*Live URL:* [Click Here](https://htmlify.me/r/0jeb)
 
 # Features
 Responsive Design: Adapts to various screen sizes for optimal viewing on different devices.
@@ -24,7 +24,7 @@ cd mini-project-using-css
 ## Usage
 Open the `index.html` file in your preferred web browser to view the project.
 Modify the HTML and CSS files as needed to customize the content and design.
-Project is hosted on [HTMLify](https://HTMLify.artizote.com) so you can also see it from above link if you just want to see it.
+Project is hosted on [HTMLify](https://HTMLify.me) so you can also see it from above link if you just want to see it.
 
 
 # File Structure
